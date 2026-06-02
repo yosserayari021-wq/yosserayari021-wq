@@ -22,6 +22,6 @@ I am a passionate junior engineer focused on **Web Intelligence** and **Process 
 ---
 
 ### 📫 Connect with me
-- **GitHub:** [yosserayari021-wq](https://github.com/yosserayari021-wq)
-- **LinkedIn:** [Your Name](https://www.linkedin.com/in/your-profile-url)
+- **GitHub:** [yosserayari](https://github.com/yosserayari)
+- **LinkedIn:** [Your Name](www.linkedin.com/in/yosr-ayari-0a172940a)
 - **Learning:** Currently diving deeper into **Headless Browser Execution** and **API Security**.
